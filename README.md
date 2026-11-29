@@ -1,28 +1,16 @@
 # Barbearia Imperial
 
-**Em desenvolvimento** · [Acessar a demonstração](https://leandroboeriz.github.io/barbearia-imperial/)
+Site de portfólio para uma barbearia fictícia, desenvolvido com HTML, CSS e JavaScript.
 
-Site responsivo em HTML e CSS para uma barbearia fictícia. A versão atual apresenta serviços, preços, horários e um link demonstrativo para WhatsApp.
+## Como experimentar
 
-## Sobre o projeto
+1. Clique em **Escolher um serviço**.
+2. Selecione Corte, Barba ou Combo para ver o serviço e o preço.
+3. Clique em **Ver prévia do agendamento** para conferir a mensagem gerada.
 
-A Barbearia Imperial é uma página institucional que apresenta os serviços, preços e informações de contato de uma barbearia.
+Ao trocar de serviço, o JavaScript atualiza o resumo e a mensagem. 
+O agendamento é uma simulação feita na própria página.
 
-## Tecnologias utilizadas
+## Como executar localmente
 
-- HTML5 — estrutura e organização do conteúdo.
-- CSS3 — estilização e identidade visual.
-- Flexbox — organização dos elementos.
-- Media Queries — adaptação para diferentes tamanhos de tela.
-
-## Funcionalidades
-
-- Menu de navegação entre seções.
-- Apresentação dos serviços e preços.
-- Layout responsivo.
-- Botão de agendamento.
-- Link para WhatsApp com número demonstrativo.
-
-## Status
-
-Projeto de estudo publicado no GitHub Pages.
+Abra o arquivo `index.html` no navegador.
