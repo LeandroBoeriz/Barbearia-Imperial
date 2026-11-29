@@ -1,6 +1,6 @@
 # Barbearia Imperial
 
-https://leandroboeriz.github.io/barbearia-imperial
+[https://leandroboeriz.github.io/barbearia-imperial](https://leandroboeriz.github.io/Barbearia-Imperial/)
 
 Site de portfólio para uma barbearia fictícia, desenvolvido com HTML, CSS e JavaScript.
 
