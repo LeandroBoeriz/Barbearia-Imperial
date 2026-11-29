@@ -20,13 +20,13 @@
         </nav>
     </header>
 
-    <main>
+<main>
 
 
 <section id="inicio">
     <h2>Bem-vindo à Barbearia Imperial</h2>
     <p>Seu estilo, nossa tradição.</p>
-    <a href="#contato" class="botao-agendamento">Agende seu horário</a>
+    <a href="#servicos" class="botao-agendamento">Escolher um serviço</a>
 </section>
 
 <section id="servicos">
@@ -37,40 +37,44 @@
     <article>
         <h3>Corte masculino</h3>
         <p>Corte moderno e personalizado.</p>
+        <button id="selecionar-corte">Selecionar Corte</button>
         <p>R$ 40,00</p>
     </article>
 
     <article>
         <h3>Barba</h3>
         <p>Tratamento completo para a barba.</p>
+        <button id="selecionar-barba">Selecionar Barba</button>
         <p>R$ 30,00</p>
     </article>
 
     <article>
         <h3>Combo</h3>
         <p>Combo corte e barba.</p>
+        <button id="selecionar-corte-e-barba">Selecionar Corte e Barba</button>
         <p>R$ 70,00</p>
     </article>
 </div>
+<p id="selecao"></p>
+<a href="#contato" class="botao-agendamento">Ver prévia do agendamento</a>
 </section>
 
 <section id="sobre">
     <h2>Sobre nós</h2>
-    <p>Somos uma das melhores barbearias do mundo.</p>
+    <p>A Barbearia Imperial é uma barbearia fictícia inspirada no estilo clássico. Neste site, você pode conhecer os serviços, conferir os preços e simular um agendamento de corte, barba ou combo.</p>
 </section>
 
 <section id="contato">
-    <h2>Contate a Barbearia Imperial agora mesmo!</h2>
-    <p>Horários são reservados através do WhatsApp! Nosso atendimento funciona das 08:00h até as 18:00h</p>
+    <h2>Prévia do agendamento</h2>
+    <p>Nosso atendimento funciona das 08:00h até as 18:00h</p>
     <p>Nosso endereço fica em Rua Paralela, 154. </p>
-    <a href="https://wa.me/5511999999999"
-       class="botao-agendamento"
-       target="_blank"
-       rel="noopener noreferrer">
-    >Conversar pelo WhatsApp</a>
+    <p>Essa é uma demonstração de agendamento.</p>
+    <p id="mensagem-agendamento">Selecione um serviço para ver a prévia da mensagem.</p>
 </section>
 
 </main>
     <footer>© Barbearia Imperial</footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
